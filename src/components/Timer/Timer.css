@@ -1,0 +1,19 @@
+.timer {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 12px 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  backdrop-filter: blur(10px);
+  letter-spacing: 2px;
+  font-family: 'Courier New', monospace;
+}
+
+@media (max-width: 600px) {
+  .timer {
+    font-size: 20px;
+  }
+}
