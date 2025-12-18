@@ -186,7 +186,7 @@ This project implements advanced React optimization techniques to eliminate unne
 | **BoardGame** | Only on game state changes         |
 | **SetUpGame** | Never (fully memoized)             |
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 - [ ] AI opponent with difficulty levels
 - [ ] Theme customization (light/dark mode)
@@ -197,7 +197,7 @@ This project implements advanced React optimization techniques to eliminate unne
 - [ ] Leaderboard
 - [ ] Progressive Web App (PWA)
 
-## 👨‍💻 Author
+## Author
 
 **L31x5U**
 
